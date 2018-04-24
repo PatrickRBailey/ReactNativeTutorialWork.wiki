@@ -1,3 +1,18 @@
+# Guides
+https://lorenstewart.me/2016/11/27/a-practical-guide-to-redux/
+
+# Notes
+## Action -> Reducer -> State
+
+### Action
+An action is a plain javascript object that must define a type property.  
+
+### Reducer
+A Reducer takes an action and changes the state based on the action
+
+### State
+The data source of the application
+
 # Sample Redux Code
 ``` 
 const reducer = (state = [], action) => {
